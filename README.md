@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**Akshitha-7773/Akshitha-7773** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Welcome to My GitHub
 
-Here are some ideas to get you started:
+💻 This profile showcases my work, practice projects, and learning journey in tech.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack
+- Programming: C, Python, Java  
+- Cybersecurity: Linux, Networking, Wireshark (basic)  
+- Tools: Git, GitHub, VS Code
+
+---
+
+## 📂 Projects
+- Beginner coding projects  
+- DSA practice problems  
+- Cybersecurity mini tools (ethical)
+
+---
+
+## 🚀 Goals
+- Improve problem-solving skills  
+- Build more real-world projects  
+- Collaborate and contribute to open source
+
+---
+
+⭐ Feel free to explore the repositories below!
